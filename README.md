@@ -35,45 +35,76 @@
 ## Coding Activity & AI Telemetry
 
 <!--START_SECTION:waka-->
-<details open>
-<summary><strong>Weekly Breakdown (26 hrs 21 mins total · Africa/Nairobi)</strong></summary>
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-156%20hrs%2012%20mins-blue?style=flat)
 
-| Language | Time | Share |
-| :--- | :--- | :--- |
-| **AL** | 17 hrs 49 mins | `67.56%` |
-| **Other** | 5 hrs 29 mins | `20.84%` |
-| **JSON** | 2 hrs 56 mins | `11.13%` |
-| **Text** | 7 mins | `0.47%` |
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-18.75%20million%20lines%20of%20code-blue?style=flat)
 
-</details>
+**I'm an Early 🐤** 
 
-<details>
-<summary><strong>Commit Rhythm (36,377 commits across time & days)</strong></summary>
+```text
+🌞 Morning                15178 commits       ⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   31.49 % 
+🌆 Daytime                25690 commits       ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   53.29 % 
+🌃 Evening                7036 commits        ⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   14.60 % 
+🌙 Night                  300 commits         ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   00.62 % 
+```
+📅 **I'm Most Productive on Tuesday** 
 
-| Window | Commits | Share | | Day | Commits | Share |
-| :--- | :---: | :---: | :--- | :--- | :---: | :---: |
-| 🌞 Morning | 11,513 | `31.65%` | | Monday | 7,186 | `19.75%` |
-| 🌆 Daytime | 19,208 | `52.80%` | | **Tuesday** | **7,671** | **`21.09%`** |
-| 🌃 Evening | 5,432 | `14.93%` | | Wednesday | 7,185 | `19.75%` |
-| 🌙 Night | 224 | `0.62%` | | Thursday | 6,918 | `19.02%` |
-| | | | | Friday | 6,270 | `17.24%` |
-| | | | | Saturday | 668 | `1.84%` |
-| | | | | Sunday | 479 | `1.32%` |
+```text
+Monday                   9411 commits        ⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   19.52 % 
+Tuesday                  10283 commits       ⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   21.33 % 
+Wednesday                9638 commits        ⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   19.99 % 
+Thursday                 9176 commits        ⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   19.04 % 
+Friday                   8193 commits        ⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   17.00 % 
+Saturday                 854 commits         ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   01.77 % 
+Sunday                   649 commits         ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   01.35 % 
+```
 
-</details>
 
-<details>
-<summary><strong>AI Coding This Week (15 hrs 30 mins · 58.76%)</strong></summary>
+📊 **This Week I Spent My Time On** 
 
-- **Output:** 1,213 AI-written lines vs. 750 hand-written lines (`61.79%` AI-written)
-- **Tokens & Cost:** 3,447,691 input · 368,712 output · ~$10.11 estimated
-- **Sessions:** 16 sessions · 248 prompts (avg. 539 chars/prompt · 16 prompts/session)
-- **Models:** Haiku (1,215 lines, `100%`)
-- **Insights:** Balanced with AI · Detailed prompter · Iterative prompter · High AI trust (`46.29%` of changed lines hand-edited)
+```text
+🕑︎ Time Zone: Africa/Nairobi
 
-</details>
-<!--END_SECTION:waka-->
+💬 Programming Languages: 
+AL                       1 hr 52 mins        ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀   87.14 % 
+Markdown                 12 mins             ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   09.98 % 
+JSON                     2 mins              ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   01.73 % 
+Other                    1 min               ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   01.16 % 
+```
 
----
+🤖 **AI Coding This Week** 
 
-> Note: Keep the `<!--START_SECTION:waka-->` / `<!--END_SECTION:waka-->` markers intact if an automated action rewrites that block—otherwise your GitHub Action template may overwrite the tables back to the old ASCII bars.
+```text
+⏱ AI Coding Time: 21 mins (16.78%)
+
+✍️ 0 lines written by AI, 57 lines written by hand (0.0% AI-written)
+
+🔤 829,028 Input Tokens, 12,366 Output Tokens
+
+💵 $2.67 Estimated AI Cost This Week
+
+🧠 3 AI Sessions, 15 AI Prompts
+
+Gemini                   0 lines             ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 234 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+```
+
+**I Mostly Code in AL** 
+
+```text
+AL                       69 repos            ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀   88.46 % 
+Vue                      2 repos             ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   02.56 % 
+PHP                      2 repos             ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   02.56 % 
+JavaScript               1 repo              ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   01.28 % 
+AL Code                  1 repo              ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   01.28 % 
+```
+
+
+
+
+<!--END_SECTION:waka-->` markers intact if an automated action rewrites that block—otherwise your GitHub Action template may overwrite the tables back to the old ASCII bars.
