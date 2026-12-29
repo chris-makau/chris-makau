@@ -18,7 +18,7 @@ jobs:
 
           # Show real languages across your repos instead of only weekly WakaTime
           SHOW_LANGUAGE_PER_REPO: "True"
-          SHOW_LOC_CHART: "True"
+          SHOW_LOC_CHART: "False"
           SHOW_LINES_OF_CODE: "True"
 
           # Hide "Other" and plain text entries from the breakdown
